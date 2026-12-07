@@ -1,0 +1,194 @@
+{
+  "questionBank": [
+    {
+      "level": 1,
+      "title": "Mesej Misteri",
+      "prompt": "Kamu menerima mesej mengatakan kamu menang hadiah RM10,000 walaupun tidak menyertai pertandingan. Apa perlu kamu buat?",
+      "answers": [
+        "Tekan pautan hadiah",
+        "Berikan nombor telefon",
+        "Abaikan dan semak kesahihan mesej",
+        "Kongsi kepada kawan"
+      ],
+      "correctIndex": 2,
+      "explanations": [
+        "Pautan hadiah yang tidak dijangka boleh membawa ke laman penipuan atau mencuri maklumat.",
+        "Nombor telefon ialah maklumat peribadi. Jangan berikannya kepada pengirim yang belum disahkan.",
+        "Betul! Hadiah yang tidak dijangka perlu disemak melalui saluran rasmi. Jangan tekan pautan yang meragukan.",
+        "Berkongsi mesej itu boleh menyebabkan kawan turut terpedaya. Semak dahulu sebelum menyebarkannya."
+      ],
+      "correctExplanation": "Semak kesahihan hadiah melalui saluran rasmi dan jangan tekan pautan yang meragukan."
+    },
+    {
+      "level": 2,
+      "title": "Rahsia Kata Laluan",
+      "prompt": "Seseorang yang tidak dikenali meminta kata laluan akaun permainan kamu. Apa tindakan terbaik?",
+      "answers": [
+        "Berikan kata laluan",
+        "Kongsi dengan kawan",
+        "Jangan berikan kepada sesiapa",
+        "Hantar melalui WhatsApp"
+      ],
+      "correctIndex": 2,
+      "explanations": [
+        "Kata laluan boleh membolehkan orang lain mengambil alih akaun permainan kamu.",
+        "Walaupun dengan kawan, kata laluan perlu dirahsiakan supaya akaun kekal selamat.",
+        "Betul! Kata laluan ialah rahsia. Jangan kongsikannya dengan sesiapa.",
+        "Menghantar kata laluan melalui mesej tetap mendedahkan rahsia akaun kamu."
+      ],
+      "correctExplanation": "Kata laluan ialah rahsia. Jangan kongsikannya dengan sesiapa."
+    },
+    {
+      "level": 3,
+      "title": "Pautan Berbahaya",
+      "prompt": "Kamu menerima pautan daripada orang tidak dikenali yang meminta maklumat peribadi. Apa perlu dibuat?",
+      "answers": [
+        "Klik pautan",
+        "Isi semua maklumat",
+        "Jangan klik dan maklumkan kepada ibu bapa",
+        "Muat turun fail"
+      ],
+      "correctIndex": 2,
+      "explanations": [
+        "Pautan daripada orang tidak dikenali mungkin membawa ke laman yang mencuri maklumat.",
+        "Maklumat peribadi tidak patut dimasukkan pada laman yang belum disahkan.",
+        "Betul! Jangan buka pautan itu dan maklumkan kepada ibu bapa atau orang dewasa yang dipercayai.",
+        "Fail daripada pautan tidak dikenali mungkin berbahaya kepada peranti kamu."
+      ],
+      "correctExplanation": "Jangan klik pautan itu. Maklumkan kepada ibu bapa atau orang dewasa yang dipercayai."
+    },
+    {
+      "level": 4,
+      "title": "Tawaran Terlalu Hebat",
+      "prompt": "Sebuah kedai dalam talian menawarkan telefon RM1 sahaja. Apakah tindakan paling selamat?",
+      "answers": [
+        "Terus membuat pembayaran",
+        "Semak kedai dan ulasan terlebih dahulu",
+        "Berikan nombor kad bank",
+        "Percaya kerana harganya murah"
+      ],
+      "correctIndex": 1,
+      "explanations": [
+        "Jangan terburu-buru membayar tawaran yang terlalu murah sebelum menyemak penjual.",
+        "Betul! Semak kesahihan kedai dan ulasan melalui sumber yang boleh dipercayai dahulu.",
+        "Jangan berikan butiran kad bank kepada kedai yang belum disahkan.",
+        "Harga yang sangat murah bukan bukti tawaran itu benar; ia mungkin umpan penipuan."
+      ],
+      "correctExplanation": "Semak kesahihan kedai dan ulasan melalui sumber yang boleh dipercayai sebelum membeli."
+    },
+    {
+      "level": 5,
+      "title": "Kod OTP Rahsia",
+      "prompt": "Seseorang menelefon dan meminta kod OTP yang dihantar ke telefon kamu. Apa perlu dibuat?",
+      "answers": [
+        "Berikan kod OTP",
+        "Hantar gambar mesej OTP",
+        "Jangan berkongsi kod OTP",
+        "Berikan kepada orang yang mengaku pegawai bank"
+      ],
+      "correctIndex": 2,
+      "explanations": [
+        "Kod OTP boleh digunakan untuk mengesahkan akses atau transaksi. Jangan berikannya.",
+        "Gambar mesej itu juga mendedahkan kod rahsia yang sama.",
+        "Betul! Simpan kod OTP untuk diri sendiri, walaupun pemanggil mengaku pegawai.",
+        "Pemanggil mungkin menyamar. Pegawai yang sah tidak memerlukan kamu membacakan kod OTP."
+      ],
+      "correctExplanation": "Jangan kongsi kod OTP dengan sesiapa, walaupun pemanggil mengaku pegawai bank."
+    },
+    {
+      "level": 6,
+      "title": "Menang Hadiah Permainan",
+      "prompt": "Kamu nampak iklan menawarkan mata permainan percuma jika memasukkan ID dan kata laluan akaun. Apa tindakan terbaik?",
+      "answers": [
+        "Masukkan semua maklumat",
+        "Cuba kerana percuma",
+        "Jangan masukkan maklumat dan semak sumber rasmi permainan",
+        "Berikan akaun kepada kawan"
+      ],
+      "correctIndex": 2,
+      "explanations": [
+        "Memberi ID dan kata laluan pada iklan tidak dikenali boleh menyebabkan akaun dicuri.",
+        "Tawaran percuma boleh menjadi umpan untuk mendapatkan maklumat akaun.",
+        "Betul! Jangan masukkan maklumat akaun. Semak tawaran melalui laman atau saluran rasmi permainan.",
+        "Jangan serahkan akaun atau kata laluannya kepada orang lain."
+      ],
+      "correctExplanation": "Jangan masukkan maklumat akaun. Semak tawaran melalui sumber rasmi permainan."
+    },
+    {
+      "level": 7,
+      "title": "Menyamar Sebagai Kawan",
+      "prompt": "Kamu menerima mesej daripada akaun kawan yang meminta wang dengan segera. Apa tindakan terbaik?",
+      "answers": [
+        "Terus pindahkan wang",
+        "Hubungi kawan melalui nombor atau saluran lain untuk mengesahkan",
+        "Hantar nombor akaun bank",
+        "Abaikan semua mesej kawan"
+      ],
+      "correctIndex": 1,
+      "explanations": [
+        "Akaun kawan mungkin telah diambil alih. Sahkan permintaan sebelum menghantar wang.",
+        "Betul! Hubungi kawan melalui nombor atau saluran lain yang kamu sudah kenali.",
+        "Jangan kongsi maklumat bank sebelum memastikan permintaan itu benar-benar daripada kawan.",
+        "Tidak perlu mengabaikan semua mesej; semak permintaan wang itu dengan kawan secara terus."
+      ],
+      "correctExplanation": "Sahkan permintaan dengan menghubungi kawan melalui nombor atau saluran lain yang diketahui."
+    },
+    {
+      "level": 8,
+      "title": "Maklumat Peribadi",
+      "prompt": "Orang tidak dikenali meminta alamat rumah dan nama sekolah kamu melalui internet. Apa perlu dilakukan?",
+      "answers": [
+        "Berikan alamat",
+        "Hantar gambar rumah",
+        "Jangan kongsi dan beritahu orang dewasa yang dipercayai",
+        "Kongsi lokasi semasa"
+      ],
+      "correctIndex": 2,
+      "explanations": [
+        "Alamat rumah boleh mendedahkan tempat tinggal kamu kepada orang yang tidak dikenali.",
+        "Gambar rumah juga mungkin menunjukkan lokasi atau maklumat peribadi kamu.",
+        "Betul! Jangan kongsi alamat, sekolah atau lokasi. Beritahu orang dewasa yang dipercayai.",
+        "Lokasi semasa ialah maklumat peribadi; jangan kongsikannya dengan orang tidak dikenali."
+      ],
+      "correctExplanation": "Jangan kongsi maklumat lokasi atau sekolah. Beritahu orang dewasa yang dipercayai."
+    },
+    {
+      "level": 9,
+      "title": "Panggilan Palsu",
+      "prompt": "Seseorang menelefon dan mengaku pegawai bank. Dia meminta nombor kad bank dan PIN kamu. Apa tindakan terbaik?",
+      "answers": [
+        "Berikan nombor kad dan PIN",
+        "Ikut semua arahannya",
+        "Tamatkan panggilan dan hubungi bank melalui nombor rasmi",
+        "Hantar gambar kad bank"
+      ],
+      "correctIndex": 2,
+      "explanations": [
+        "Nombor kad dan PIN boleh digunakan untuk mengakses atau mencuri wang kamu.",
+        "Jangan ikut arahan pemanggil sebelum mengesahkan identitinya secara bebas.",
+        "Betul! Tamatkan panggilan dan hubungi bank sendiri menggunakan nombor rasmi.",
+        "Gambar kad bank mendedahkan maklumat yang boleh disalahgunakan."
+      ],
+      "correctExplanation": "Tamatkan panggilan. Hubungi bank sendiri melalui nombor rasmi dan jangan kongsi PIN."
+    },
+    {
+      "level": 10,
+      "title": "Pertarungan Akhir (BOSS LEVEL)",
+      "prompt": "Kamu telah tertekan pautan scam dan memasukkan maklumat akaun. Apakah tindakan paling tepat?",
+      "answers": [
+        "Buat tidak tahu",
+        "Padam mesej sahaja",
+        "Segera beritahu ibu bapa atau orang dewasa dipercayai, tukar kata laluan dan hubungi bank jika melibatkan akaun kewangan",
+        "Tunggu penipu menghubungi semula"
+      ],
+      "correctIndex": 2,
+      "explanations": [
+        "Bertindak cepat boleh membantu melindungi akaun; jangan biarkan maklumat yang terdedah tanpa tindakan.",
+        "Memadam mesej sahaja tidak menghalang orang lain daripada menggunakan maklumat akaun yang telah dimasukkan.",
+        "Betul! Beritahu orang dewasa, tukar kata laluan segera, dan hubungi bank jika akaun kewangan terlibat.",
+        "Jangan tunggu penipu. Dapatkan bantuan orang dewasa dan lindungi akaun dengan segera."
+      ],
+      "correctExplanation": "Beritahu orang dewasa dengan segera, tukar kata laluan dan hubungi bank jika akaun kewangan terlibat."
+    }
+  ]
+}
