@@ -477,3 +477,4 @@ function run(mode) {
 }
 
 window.run = run;
+run('play');
